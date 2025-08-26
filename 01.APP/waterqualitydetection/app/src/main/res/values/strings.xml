@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">水质检测</string>
+    <string name="debug">调试</string>
+    <string name="history">历史数据</string>
+    <string name="setting">设置</string>
+
+    <string name="country_prompt">Choose a country</string>
+    <string-array name="country_arrays">
+        <item>Temp</item>
+        <item>Muddy</item>
+        <item>PH</item>
+        <item>Water</item>
+    </string-array>
+</resources>
